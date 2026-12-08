@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+*.db-wal
+*.db-shm
+*.db-journal
+FoodShare/backups/
+FoodShare/uploads/
